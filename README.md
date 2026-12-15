@@ -1,7 +1,7 @@
 # IT Help-Desk Ticket Analysis (End-to-End Data Analytics Project)
 
 
-**Live Interactive Dashboard:** [Launch Streamlit App](https://it-app-desk-ticket-analysis2500320100288-fng3pnhojxodu49vrvapv.streamlit.app/)
+**Live Interactive Dashboard:** [Launch Streamlit App](https://it-app-desk-ticket-analysis2500320100291-qxh7kskngmhf9sb8d9w5a.streamlit.app/)
 
 An end-to-end IT Service Management (ITSM) analytics pipeline analyzing 66,691 IT help-desk tickets across workflow stages, SLA compliance, agent workload, and project bottlenecks using Python, SQL (SQLite), Excel, Power BI, and Streamlit.
 
